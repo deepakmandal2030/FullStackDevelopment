@@ -1,0 +1,181 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #1f2937;
+  background-color: #f3f4f6;
+}
+
+code {
+  font-family: Consolas, Monaco, "Courier New", monospace;
+  background-color: #f3f4f6;
+  padding: 0.1rem 0.35rem;
+  border-radius: 3px;
+}
+
+/* Flexbox for header branding and navigation */
+.site-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 1rem 1.5rem;
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.site-nav {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.site-nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* CSS Grid for main learning area and sidebar */
+.main-layout {
+  display: grid;
+  grid-template-columns: 2.4fr 1fr;
+  gap: 1.5rem;
+  max-width: 1120px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+  align-items: start;
+}
+
+.section-box,
+.sidebar-box {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-box h1,
+.section-box h2,
+.sidebar-box h2 {
+  margin-top: 0;
+}
+
+/* Flexbox for wrapping subject resource blocks */
+.subject-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.subject-item {
+  flex: 1 1 250px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 1rem;
+  background-color: #fafafa;
+}
+
+.subject-item h2 {
+  font-size: 1.15rem;
+}
+
+.subject-item a,
+.guide-note a,
+.sidebar-box a {
+  color: #1d4ed8;
+}
+
+.guide-note {
+  padding-top: 0.75rem;
+  margin-top: 0.75rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.guide-note:first-of-type {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.media-card {
+  margin: 1rem 0;
+}
+
+.media-card img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+}
+
+.media-card figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+/* Flexbox for video and audio players */
+.media-players {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.media-players video {
+  max-width: 100%;
+  height: auto;
+}
+
+.site-footer {
+  max-width: 1120px;
+  margin: 0 auto 2rem;
+  padding: 0 1rem;
+  text-align: center;
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+/* Tablet layout */
+@media (max-width: 900px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .section-box,
+  .sidebar-box {
+    padding: 1rem;
+  }
+}
