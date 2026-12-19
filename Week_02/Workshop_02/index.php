@@ -6,28 +6,28 @@
     [
       "title" => "Web Development Basics",
       "description" => "Structure pages with HTML and style them with CSS from scratch.",
-      "image" => "media/network-flow.png",
+      "image" => "assets/images/network-flow.png",
       "alt" => "Diagram showing a browser requesting a webpage from a web server",
       "category" => ["Level" => "Beginner", "Length" => "6 weeks"]
     ],
     [
       "title" => "Database Design Essentials",
       "description" => "Entity-relationship diagrams, normalization and clear SQL queries.",
-      "image" => "media/study-plan.png",
+      "image" => "assets/images/study-plan.png",
       "alt" => "Weekly study schedule with theory and practice blocks",
       "category" => ["Level" => "Intermediate", "Length" => "8 weeks"]
     ],
     [
       "title" => "PHP for Beginners",
       "description" => "Variables, arrays and functions: your first dynamic pages.",
-      "image" => "media/network-flow.png",
+      "image" => "assets/images/network-flow.png",
       "alt" => "Diagram of a server processing a PHP request",
       "category" => ["Level" => "Beginner", "Length" => "5 weeks"]
     ],
     [
       "title" => "Responsive Layouts with Flexbox & Grid",
       "description" => "Build layouts that adapt from phones to wide desktop screens.",
-      "image" => "media/study-plan.png",
+      "image" => "assets/images/study-plan.png",
       "alt" => "Layout plan showing flexible content blocks",
       "category" => ["Level" => "Intermediate", "Length" => "1 week"]
     ]
@@ -47,7 +47,7 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="brand">StudyShelf</div>
+    <div class="brand">STUDY-DOT</div>
     <nav class="site-nav" aria-label="Resource sections">
       <a href="#subjects">Subjects</a>
       <a href="#courses">Courses</a>
@@ -66,8 +66,17 @@
           in one place for self-study and exam prep.
         </p>
 
+        <figure class="hero-photo">
+          <img src="https://images.pexels.com/photos/574077/pexels-photo-574077.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000"
+               alt="Person writing HTML code on a laptop" width="1000" height="667" loading="lazy"
+               onerror="this.parentNode.style.display='none'" />
+        </figure>
+
         <div class="subject-row">
           <article class="subject-item">
+            <img class="subject-photo" src="https://images.pexels.com/photos/270404/pexels-photo-270404.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600"
+                 alt="HTML code displayed on a computer monitor" width="600" height="400" loading="lazy"
+                 onerror="this.style.display='none'" />
             <h2>Web Technologies &amp; Markup</h2>
             <p>
               Core reference notes on structuring documents cleanly, linking pages, and
@@ -81,6 +90,9 @@
           </article>
 
           <article class="subject-item">
+            <img class="subject-photo" src="https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600"
+                 alt="Programming code on a laptop screen" width="600" height="400" loading="lazy"
+                 onerror="this.style.display='none'" />
             <h2>Databases &amp; Data Modeling</h2>
             <p>
               Revision checklists for entity-relationship diagrams, normalization rules,
@@ -163,30 +175,32 @@
         </p>
 
         <figure class="media-card">
-          <img src="media/network-flow.png" alt="Diagram showing a student browser requesting a webpage from a web server" />
+          <img src="assets/images/network-flow.png" alt="Diagram showing a student browser requesting a webpage from a web server" />
           <figcaption>Figure 1: Client-server request and response cycle during page load.</figcaption>
         </figure>
 
         <figure class="media-card">
-          <img src="media/study-plan.png" alt="Weekly revision schedule showing study blocks and practice sessions" />
+          <img src="assets/images/study-plan.png" alt="Weekly revision schedule showing study blocks and practice sessions" />
           <figcaption>Figure 2: Sample weekly study schedule balancing theory and practice.</figcaption>
         </figure>
 
         <div class="media-players">
-          <video controls width="360">
-            <source src="media/lecture-overview.mp4" type="video/mp4" />
-            Your browser does not support the HTML5 video element.
-          </video>
+          <div class="video-block">
+            <p class="audio-label">Lecture video (YouTube)</p>
+            <div class="video-embed">
+              <iframe src="https://www.youtube.com/embed/a_iQb1lnAEQ"
+                title="Learn HTML and CSS - Full Course for Beginners (freeCodeCamp.org)"
+                allow="accelerometer; encrypted-media; picture-in-picture; fullscreen"
+                allowfullscreen loading="lazy"></iframe>
+            </div>
+          </div>
 
           <div class="audio-block">
             <p class="audio-label">Revision audio</p>
-            <audio controls>
-              <source src="media/revision-audio.mp3" type="audio/mpeg" />
+            <audio controls preload="metadata">
+              <source src="assets/audio/revision-audio.mp3" type="audio/mpeg" />
               Your browser does not support the HTML5 audio element.
             </audio>
-            <p class="audio-label">Revision audio (YouTube)</p>
-            <iframe class="yt-audio" src="https://www.youtube.com/embed/xuP4g7IDgDM"
-              title="Revision audio from YouTube" allow="encrypted-media" loading="lazy"></iframe>
           </div>
         </div>
       </section>
@@ -207,7 +221,7 @@
   </div>
 
   <footer class="site-footer">
-    <p>StudyShelf &mdash; Student Learning Resource Platform (5CS045 Week 2)</p>
+    <p>STUDY-DOT &mdash; Student Learning Resource Platform (5CS045 Week 2)</p>
   </footer>
 </body>
 </html>
